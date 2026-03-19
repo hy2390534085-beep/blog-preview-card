@@ -1,0 +1,132 @@
+/* Import fonts */
+@font-face {
+  font-family: 'Figtree';
+  src: url('./assets/fonts/Figtree-VariableFont_wght.ttf') format('truetype');
+  font-weight: 500 800;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Figtree';
+  src: url('./assets/fonts/Figtree-Italic-VariableFont_wght.ttf') format('truetype');
+  font-weight: 500 800;
+  font-style: italic;
+}
+
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Figtree', sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: hsl(0, 0%, 7%);
+  background-color: hsl(47, 88%, 63%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Blog card styles */
+.blog-card {
+  background-color: hsl(0, 0%, 100%);
+  border: 1px solid hsl(0, 0%, 7%);
+  border-radius: 16px;
+  box-shadow: 8px 8px 0 hsl(0, 0%, 7%);
+  padding: 24px;
+  max-width: 384px;
+  width: 100%;
+}
+
+/* Blog image */
+.blog-image {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 24px;
+}
+
+/* Blog category */
+.category {
+  display: inline-block;
+  background-color: hsl(47, 88%, 63%);
+  font-weight: 800;
+  font-size: 14px;
+  padding: 6px 12px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+}
+
+/* Blog date */
+.date {
+  font-size: 14px;
+  color: hsl(0, 0%, 7%);
+  margin-bottom: 16px;
+}
+
+/* Blog title */
+.title {
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 16px;
+  transition: color 0.3s ease;
+}
+
+.title:hover {
+  color: hsl(47, 88%, 63%);
+  cursor: pointer;
+}
+
+/* Blog description */
+.description {
+  color: hsl(0, 0%, 42%);
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+
+/* Author section */
+.author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.author-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.author-name {
+  font-weight: 800;
+  font-size: 14px;
+}
+
+/* Attribution */
+.attribution {
+  font-size: 11px;
+  text-align: center;
+  margin-top: 32px;
+  width: 100%;
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+/* Responsive adjustments */
+@media (max-width: 400px) {
+  .blog-card {
+    padding: 20px;
+  }
+  
+  .title {
+    font-size: 20px;
+  }
+}
